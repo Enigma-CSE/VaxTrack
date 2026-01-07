@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vaccination Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header class="dashboard-header">
+            <div>
+                <h1 id="child-name-display">Loading...</h1>
+                <p id="child-age-display" class="stage-time">...</p>
+            </div>
+            <a href="index.html" class="logout-btn" onclick="logout()">Exit Dashboard</a>
+        </header>
+
+        <main>
+            <div id="timeline-container" class="timeline">
+                <!-- Javascript will populate this -->
+                <div class="timeline-item">
+                    <div class="card glass-card">
+                        <p>Loading your vaccination schedule...</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Configuration for Backend URL -->
+    <script>
+        const API_BASE = 'http://localhost:3000/api';
+    </script>
+    <script src="assets/script.js"></script>
+    <script>
+        // Init logic specifically for edit page
+        document.addEventListener('DOMContentLoaded', () => {
+            if (window.location.pathname.includes('edit.html')) {
+                loadDashboard();
+            }
+        });
+    </script>
+</body>
+
+</html>

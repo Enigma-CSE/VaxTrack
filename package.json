@@ -1,0 +1,12 @@
+{
+    "name": "vaccine-reminder-root",
+    "version": "1.0.0",
+    "description": "Root entry point for Vaccine Reminder App",
+    "scripts": {
+        "start": "cd backend && node server.js",
+        "backend": "cd backend && node server.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC"
+}
